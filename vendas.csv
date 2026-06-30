@@ -1,0 +1,26 @@
+data,produto,categoria,quantidade,preco_unitario
+2024-01-05,Caneta Azul,Papelaria,120,2.50
+2024-01-05,Caderno 96fls,Papelaria,45,15.00
+2024-01-06,Mochila,Acessórios,12,89.90
+2024-01-07,Lápis HB,Papelaria,200,1.20
+2024-01-08,Borracha,Papelaria,150,1.50
+2024-01-10,Estojo,Acessórios,30,22.00
+2024-01-12,Caneta Azul,Papelaria,98,2.50
+2024-01-14,Marca Texto,Papelaria,60,4.50
+2024-01-15,Caderno 96fls,Papelaria,38,15.00
+2024-01-18,Mochila,Acessórios,8,89.90
+2024-02-02,Caneta Azul,Papelaria,140,2.50
+2024-02-03,Lápis HB,Papelaria,180,1.20
+2024-02-05,Estojo,Acessórios,25,22.00
+2024-02-09,Caderno 96fls,Papelaria,52,15.00
+2024-02-11,Borracha,Papelaria,170,1.50
+2024-02-14,Mochila,Acessórios,15,89.90
+2024-02-18,Marca Texto,Papelaria,75,4.50
+2024-02-20,Caneta Azul,Papelaria,110,2.50
+2024-03-01,Estojo,Acessórios,33,22.00
+2024-03-03,Caderno 96fls,Papelaria,60,15.00
+2024-03-06,Lápis HB,Papelaria,220,1.20
+2024-03-10,Mochila,Acessórios,20,89.90
+2024-03-12,Borracha,Papelaria,140,1.50
+2024-03-15,Marca Texto,Papelaria,82,4.50
+2024-03-20,Caneta Azul,Papelaria,135,2.50
