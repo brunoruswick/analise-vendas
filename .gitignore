@@ -1,0 +1,16 @@
+# Python compilado
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambientes virtuais
+venv/
+.venv/
+env/
+
+# Configurações de IDEs (VS Code, PyCharm)
+.vscode/
+.idea/
+
+# Planilhas locais temporárias
+~$*.xls*
